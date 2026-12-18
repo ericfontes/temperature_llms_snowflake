@@ -1,0 +1,1 @@
+create me a single .html page with results in a table and char based on the results of my last query.
